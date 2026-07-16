@@ -8,3 +8,6 @@ Requillo_Activity01
 
 
 <img width="948" height="562" alt="Screenshot 2026-07-16 222538" src="https://github.com/user-attachments/assets/4c504667-81de-4b4e-9969-fd92b6eeaa63" />
+
+
+<img width="959" height="548" alt="Screenshot 2026-07-16 225913" src="https://github.com/user-attachments/assets/85097be5-f5fd-49c4-9f2f-1ad013c1466f" />
