@@ -12,8 +12,10 @@ Requillo_Activity01
 
 <img width="959" height="548" alt="Screenshot 2026-07-16 225913" src="https://github.com/user-attachments/assets/85097be5-f5fd-49c4-9f2f-1ad013c1466f" />
 
-## Activity 2
+## Requillo_Activity 2
 
 Simple Banking System — Laravel REST API with Customers, Accounts, and Transactions.
 
 See the `Activity2/` folder for the full project (models, migrations, seeders, controllers, and API routes).
+
+https://drive.google.com/file/d/1i_uWJK3ISnm4slkBrXysOHEWeKqeUVas/view?usp=sharing
